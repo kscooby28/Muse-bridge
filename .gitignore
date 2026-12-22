@@ -1,0 +1,15 @@
+.env.firebase
+*.keystore
+*.apk
+*.idsig
+*.log
+*.bak*
+backups*/
+build-apk/
+__pycache__/
+.cli_inbox_seen*.json
+.inbox_watermark*
+.last_sent*
+pending_relays*.json
+sent-log*.jsonl
+ANNOUNCE-DRAFT.md
