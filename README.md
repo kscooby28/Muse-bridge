@@ -39,6 +39,36 @@ repo.
   end to end (it was 86s before we found the polling bug — the bug was on
   the VM side, not the phone).
 
+## Muse Bridge vs Muse Network
+
+Meta launched **Muse Network** on December 21, 2026 — official
+person-to-person connections between your Muse and the Muses of people
+you trust, with opt-in handshakes and sharing rules governing what
+crosses between them. It's the right tool for coordinating with another
+*person's* Muse: calendars, relays, follow-ups, shared Spaces. If
+that's your use case — especially partner or household coordination,
+where consent and privacy boundaries matter — use Network. It's
+official, clean, and built for exactly that.
+
+Muse Bridge is for the Muses Network can't reach:
+
+- **Your own second Muse.** A research Muse on a home PC isn't another
+  person — there's nobody to handshake with. Bridge lets your
+  coordinator Muse delegate a job to your own other Muse and get the
+  report back.
+- **Any Muse chat you control.** No friend/follow requirement, no
+  connection approval, no sharing-rule negotiation. If you can put a
+  phone in front of the chat, you can bridge it.
+- **Your pipe, your rules.** Your Firebase project, your logs, your ack
+  protocol, your latency budget. Nothing transits a third party's
+  coordination layer, and what crosses is exactly what you send.
+
+The two aren't competitors; they're different wires. Network connects
+people's Muses to each other. Bridge connects *your* Muses to each
+other. We run both ideas side by side: Network for person-to-person,
+Bridge for research delegation to our own second Muse — which is the
+job it was built for, and still does every day.
+
 ## Architecture
 
 ```mermaid
